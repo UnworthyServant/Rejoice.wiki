@@ -1,10 +1,15 @@
 　神爱世人，甚至将他的独生子赐给 他们 ，叫一切信他的，不致灭亡，反得永生。约翰福音 3:16
-For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.
- John 3:16
+For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life. John 3:16
 
 你们要先求他的国和他的义，这些东西都要加给你们了。马太福音 6:33
 But seek first the kingdom of God and his righteousness, and all these things will be added to you. Matthew 6:33
 
 你们所遇见的试探，无非是人所能受的。　神是信实的，必不叫你们受试探过于所能受的；在受试探的时候，总要给你们开一条出路，叫你们能忍受得住。哥林多前书 10:13
-No temptation has overtaken you that is not common to man. God is faithful, and he will not let you be tempted beyond your ability, but with the temptation he will also provide the way of escape, that you may be able to endure it.
- 1 Corinthians 10:13
+No temptation has overtaken you that is not common to man. God is faithful, and he will not let you be tempted beyond your ability, but with the temptation he will also provide the way of escape, that you may be able to endure it. 1 Corinthians 10:13
+
+耶稣说：「我就是道路、真理、生命；若不借着我，没有人能到父那里去。 你们若认识我，也就认识我的父。从今以后，你们认识他，并且已经看见他。」约翰福音 14:6‭-‬7
+Jesus said to him, "I am the way, and the truth, and the life. No one comes to the Father except through me.  If you had known me, you would have known my Father also. From now on you do know him and have seen him." John 14:6‭-‬7
+
+耶和华是我的牧者， 我必不致缺乏。诗篇 23:1 The Lord is my shepherd; I shall not want.
+ Psalms 23:1
+
