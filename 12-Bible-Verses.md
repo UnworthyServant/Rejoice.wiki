@@ -13,3 +13,5 @@ Jesus said to him, "I am the way, and the truth, and the life. No one comes to t
 耶和华是我的牧者， 我必不致缺乏。诗篇 23:1 The Lord is my shepherd; I shall not want.
  Psalms 23:1
 
+你当倚靠耶和华而行善， 住在地上，以他的信实为粮；  又要以耶和华为乐， 他就将你心里所求的赐给你。诗篇 37:3‭-‬4
+Trust in the Lord , and do good; dwell in the land and befriend faithfulness. Delight yourself in the Lord , and he will give you the desires of your heart. Psalms 37:3‭-‬4 
