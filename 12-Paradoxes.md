@@ -1,4 +1,7 @@
 1. 慈爱和公义 Love & Righteous
+1. 神的绝对主权和人的完全自由 The sovereignty of God, the free will of man
+1. Oneness and diversity 合一与多样
+
 
 ## Notes
 ### 1. 慈爱和公义  
